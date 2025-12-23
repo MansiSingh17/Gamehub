@@ -1,0 +1,188 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+}
+
+/* Theme Variables - Soft Pastel Gaming Colors */
+.theme-dark {
+  --bg-primary: #1a1f2e;
+  --bg-secondary: #252b3d;
+  --bg-tertiary: #2f3648;
+  --text-primary: #ffffff;
+  --text-secondary: #c5d3e8;
+  --accent-primary: #647FBC;
+  --accent-secondary: #91ADC8;
+  --accent-tertiary: #AED6CF;
+  --accent-quaternary: #FAFDD6;
+  --border-color: #3d4663;
+  --success-color: #AED6CF;
+  --gradient-primary: linear-gradient(135deg, #647FBC 0%, #91ADC8 100%);
+  --gradient-secondary: linear-gradient(135deg, #91ADC8 0%, #AED6CF 100%);
+  --gradient-tertiary: linear-gradient(135deg, #AED6CF 0%, #FAFDD6 100%);
+  --gradient-quaternary: linear-gradient(135deg, #647FBC 0%, #AED6CF 100%);
+}
+
+.theme-light {
+  --bg-primary: #FAFDD6;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f5f8fc;
+  --text-primary: #2c3e50;
+  --text-secondary: #546e7a;
+  --accent-primary: #647FBC;
+  --accent-secondary: #91ADC8;
+  --accent-tertiary: #AED6CF;
+  --accent-quaternary: #5a6fa8;
+  --border-color: #d4dfe8;
+  --success-color: #AED6CF;
+  --gradient-primary: linear-gradient(135deg, #647FBC 0%, #91ADC8 100%);
+  --gradient-secondary: linear-gradient(135deg, #91ADC8 0%, #AED6CF 100%);
+  --gradient-tertiary: linear-gradient(135deg, #AED6CF 0%, #FAFDD6 100%);
+  --gradient-quaternary: linear-gradient(135deg, #647FBC 0%, #AED6CF 100%);
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-container {
+    transition: none;
+  }
+}
+
+main {
+  flex: 1;
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--gradient-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  z-index: 1000;
+  font-weight: bold;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Links */
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a {
+    transition: none;
+  }
+}
+
+a:hover {
+  color: var(--accent-secondary);
+  text-decoration: underline;
+}
+
+a:focus {
+  outline: 0.125rem solid var(--accent-primary);
+  outline-offset: 0.125rem;
+}
+
+/* Responsive Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Section Headings */
+.section-heading {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-weight: 800;
+  position: relative;
+  display: inline-block;
+}
+
+.section-heading::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  width: 50%;
+  height: 0.25rem;
+  background: var(--gradient-primary);
+  border-radius: 0.125rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+  font-weight: 900;
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-bottom: 0.5rem;
+}
+
+/* Utility Classes */
+.gradient-text {
+  background: var(--gradient-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glow-effect {
+  box-shadow: 0 0 1.25rem rgba(100, 127, 188, 0.5);
+}
+
+@media (min-width: 768px) {
+  main {
+    padding: 3rem 2rem;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+  }
+
+  .page-title {
+    font-size: 2.5rem;
+  }
+}

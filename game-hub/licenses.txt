@@ -1,0 +1,56 @@
+FEATURED GAME IMAGES:
+
+Image: featured-1.jpg
+Source: https://unsplash.com/photos/black-sony-ps-4-game-controller-Zjfhaw1w2Q4
+License: https://unsplash.com/license
+
+Image: featured-2.jpg
+Source: https://unsplash.com/photos/pikachu-and-friends-in-a-forest-setting-7_erpOkSuLw
+License: https://unsplash.com/license
+
+Image: featured-3.jpg
+Source: https://unsplash.com/photos/a-man-in-a-helmet-holding-a-gun-IqCM6QITyA4
+License: https://unsplash.com/license
+
+GAME LIBRARY IMAGES:
+
+Image: game-1.jpg
+Source: https://unsplash.com/photos/a-car-drifts-around-a-track-creating-smoke-ZXtbgSwQtVc
+License: https://unsplash.com/license
+
+Image: game-2.jpg
+Source: https://unsplash.com/photos/a-figurine-of-a-boy-on-a-skateboard-qVI0PYeyzHo
+License: https://unsplash.com/license
+
+Image: game-3.jpg
+Source: https://unsplash.com/photos/white-and-black-stars-in-the-sky-4CWoeMROYJ8
+License: https://unsplash.com/license
+
+Image: game-4.jpg
+Source: https://unsplash.com/photos/man-in-blue-jacket-driving-car-nl2TK3fgmdI
+License: https://unsplash.com/license
+
+Image: game-5.jpg
+Source: https://unsplash.com/photos/a-demonic-queen-with-large-wings-and-horns-XBSEFXVpxJM
+License: https://unsplash.com/license
+
+Image: game-6.jpg
+Source: https://unsplash.com/photos/a-chess-board-with-a-bunch-of-figurines-on-it-mjEjcOVkoPA
+License: https://unsplash.com/license
+
+Image: game-7.jpg
+Source: https://unsplash.com/photos/brown-wooden-blocks-on-blue-textile-9tamF4J0vLk
+License: https://unsplash.com/license
+
+Image: game-8.jpg
+Source: https://unsplash.com/photos/a-suit-of-armor-sitting-on-top-of-a-stone-floor-Ap3_WmLkYY4
+License: https://unsplash.com/license
+
+Image: game-9.jpg
+Source: https://unsplash.com/photos/miniature-buildings-make-up-a-detailed-city-scene-bu7cqNhG9ug
+License: https://unsplash.com/license
+
+HERO BACKGROUND IMAGE:
+Image: hero-bg.jpg
+Source: https://unsplash.com/photos/brown-and-green-castle-Q3oCCI2NNjU
+License: https://unsplash.com/license

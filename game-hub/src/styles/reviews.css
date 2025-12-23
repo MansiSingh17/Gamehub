@@ -1,0 +1,286 @@
+/* Reviews Page Styles */
+.reviews-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.add-review-button {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  box-shadow: 0 0.5rem 1.5rem rgba(100, 127, 188, 0.4);
+  text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add-review-button {
+    transition: none;
+  }
+}
+
+.add-review-button:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 0.75rem 2rem rgba(100, 127, 188, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add-review-button:hover {
+    transform: none;
+  }
+}
+
+.add-review-button:focus {
+  outline: 0.125rem solid var(--accent-primary);
+  outline-offset: 0.25rem;
+}
+
+/* Form Section */
+.review-form-section {
+  background: var(--gradient-secondary);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 2rem rgba(145, 173, 200, 0.3);
+  border: 0.125rem solid rgba(255, 255, 255, 0.15);
+}
+
+.form-heading {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  color: white;
+  font-weight: 900;
+  text-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.2);
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-weight: 700;
+  color: white;
+  font-size: 1rem;
+  text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
+}
+
+.form-input {
+  padding: 0.875rem 1rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(0.625rem);
+  color: white;
+  border: 0.125rem solid rgba(255, 255, 255, 0.35);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form-input {
+    transition: none;
+  }
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.form-input:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-color: white;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 8rem;
+}
+
+.input-error {
+  border-color: var(--accent-quaternary);
+  box-shadow: 0 0 0 0.25rem rgba(250, 253, 214, 0.3);
+}
+
+.error-message {
+  color: var(--accent-quaternary);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.error-message::before {
+  content: "⚠";
+  font-size: 1rem;
+}
+
+/* Radio Group */
+.radio-group {
+  display: flex;
+  gap: 2rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  text-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
+}
+
+.radio-label input {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  accent-color: var(--accent-quaternary);
+}
+
+.submit-button {
+  background: white;
+  color: var(--accent-primary);
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 2rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .submit-button {
+    transition: none;
+  }
+}
+
+.submit-button:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.3);
+  background: var(--accent-quaternary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .submit-button:hover {
+    transform: none;
+  }
+}
+
+.submit-button:focus {
+  outline: 0.125rem solid white;
+  outline-offset: 0.25rem;
+}
+
+/* Reviews List */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.review-card {
+  background-color: var(--bg-secondary);
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 0.125rem solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-card {
+    transition: none;
+  }
+}
+
+.review-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0.25rem;
+  height: 100%;
+  background: var(--gradient-primary);
+}
+
+.review-card:hover {
+  transform: translateX(0.5rem);
+  box-shadow: 0 0.5rem 2rem rgba(100, 127, 188, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-card:hover {
+    transform: none;
+  }
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.review-game {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.review-rating {
+  font-size: 1.125rem;
+  background: var(--gradient-primary);
+  padding: 0.375rem 0.875rem;
+  border-radius: 2rem;
+  color: white;
+  font-weight: 700;
+}
+
+.review-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.review-author {
+  font-size: 0.875rem;
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .review-form-section {
+    padding: 3.5rem;
+  }
+
+  .form-heading {
+    font-size: 2.25rem;
+  }
+}
